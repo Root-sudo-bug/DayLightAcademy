@@ -4,7 +4,6 @@ import jakarta.persistence.Entity;
 import lombok.Getter;
 import lombok.Setter;
 
-
 @Entity
 @Getter
 @Setter
@@ -22,7 +21,7 @@ import lombok.Setter;
         this.phoneNumber = phoneNumber;
 
     }
-     public user() {
+     public void user() {
 
      }
 

@@ -30,7 +30,4 @@ public class Base {
     public void onUpdate() {
         UpdateDate = LocalDateTime.now();
     }
-
-
-
 }
