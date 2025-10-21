@@ -7,7 +7,7 @@ import lombok.Setter;
 @Entity
 @Getter
 @Setter
-    public  class User extends Base{
+    public  class User extends Base {
 
     private String name;
     private String email;
@@ -21,11 +21,10 @@ import lombok.Setter;
         this.phoneNumber = phoneNumber;
 
     }
-     public void user() {
-
-     }
 
     public User() {
-
     }
 }
+
+
+
